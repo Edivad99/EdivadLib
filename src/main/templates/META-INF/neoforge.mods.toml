@@ -11,6 +11,8 @@ issueTrackerURL = "https://github.com/Edivad99/EdivadLib/issues"
   modUrl = "https://www.curseforge.com/minecraft/mc-mods/edivadlib"
   authors = "Edivad99"
   description = "Just a common library for all my mods"
+  iconFile = "edivadlib_icon.png"
+  iconBlur = true
 
 [[dependencies.edivadlib]]
   modId = "neoforge"

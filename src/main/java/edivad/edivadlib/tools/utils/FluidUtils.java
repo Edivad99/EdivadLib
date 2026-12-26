@@ -41,7 +41,7 @@ public class FluidUtils {
   public static int getLiquidColorWithBiome(FluidStack fluidStack, Level level,
       BlockPos pos) {
     if (level instanceof ClientLevel clientLevel) {
-      if (fluidStack.getFluid().isSame(Fluids.WATER)) {
+      if (fluidStack.is(Fluids.WATER)) {
         return BiomeColors.getAverageWaterColor(clientLevel, pos) | 0xFF000000;
       }
     }
